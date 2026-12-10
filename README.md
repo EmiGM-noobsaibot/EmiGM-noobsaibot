@@ -223,14 +223,3 @@ Some topics I enjoy exploring:
 
 <br/>
 
-### 💡 Engineering Philosophy
-
-**Good AI engineering starts with good software engineering.**
-
-I believe in building things that work, understanding how they work, and continuously improving how we build them.
-
-<br/>
-
-<sub>Always learning. Always building.</sub>
-
-</div>
