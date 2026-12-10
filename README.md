@@ -1,15 +1,9 @@
 
-<div align="center">
-
-<img src="./github-header-banner.png" width="100%" alt="Emiliano Garcia - Software Engineer"/>
-
-<br/>
-
 # Emiliano García
 
 ### Software Engineer · AI Engineering · Data Systems
 
-Building software solutions with AI, data, and solid engineering foundations.
+Building reliable software with AI and data.
 
 <br/>
 
@@ -21,38 +15,19 @@ Building software solutions with AI, data, and solid engineering foundations.
   <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<br/><br/>
-
-<a href="#-about-me">ABOUT</a> ·
-<a href="#-technical-focus">EXPERTISE</a> ·
-<a href="#-tech-stack">TECH STACK</a> ·
-<a href="#-interests">INTERESTS</a> ·
-<a href="#-github-activity">ACTIVITY</a>
-
 </div>
 
 ---
 
 ## 👋 About Me
 
-I'm a **Software Engineer focused on AI Engineering and data-intensive software systems**.
+Software Engineer focused on **AI Engineering, Machine Learning, and data-intensive systems**.
 
-My professional experience includes developing Python applications, LLM-powered solutions, AI agents, data pipelines, and machine learning applications.
+Professional experience building Python applications, LLM-powered solutions, AI agents, data pipelines, and applied machine learning solutions.
 
-I've worked with technologies such as **Python, Django, LangChain, LangGraph, Azure, and Databricks**, as well as web scraping and data extraction tools.
+Interested in software architecture, reliable AI systems, and understanding the engineering behind the tools I use.
 
-I enjoy solving engineering problems, understanding how systems work, and building reliable software beyond simply integrating existing tools.
-
-## 🧠 Technical Focus
-
-| Area | Experience |
-|:---|:---|
-| **AI Engineering** | LLM applications, AI agents, RAG, tool integration, and workflow orchestration |
-| **Machine Learning** | Classical ML, anomaly detection, and applied model development |
-| **Data Engineering** | PySpark, ETL/ELT pipelines, data processing, and Medallion Architecture |
-| **Software Engineering** | Python, Django, REST APIs, backend development, and application architecture |
-| **Web Data Extraction** | Scrapy, web scraping, and AI-assisted data extraction |
-| **Cloud & DevOps** | Azure, Databricks, Docker, and CI/CD |
+---
 
 
 ## ⚡ Tech Stack
@@ -89,8 +64,6 @@ I enjoy solving engineering problems, understanding how systems work, and buildi
 
 
 ---
-
-
 ## 🚀 Interests
 
 Beyond my professional work, I'm interested in:
@@ -102,6 +75,7 @@ Beyond my professional work, I'm interested in:
 - **Systems Engineering:** Distributed systems, Linux, low-level programming, embedded systems, and robotics.
 
 ---
+
 
 ## 📊 GitHub Activity
 
@@ -115,8 +89,6 @@ Beyond my professional work, I'm interested in:
 </a>
 
 <br/><br/>
-
-### 🐍 Contribution Graph
 
 <picture>
   <source
