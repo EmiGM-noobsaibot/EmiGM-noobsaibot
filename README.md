@@ -1,6 +1,4 @@
 
-# Emiliano García
-
 ### Software Engineer · AI Engineering · Data Systems
 
 Building reliable software with AI and data.
